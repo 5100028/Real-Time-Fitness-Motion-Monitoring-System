@@ -1,0 +1,18 @@
+# AI 健身动作实时监测系统 - 依赖包列表
+# 使用方法: pip install -r requirements.txt
+
+# 深度学习框架
+ultralytics>=8.0.0          # YOLOv8 姿态估计模型
+
+# 计算机视觉
+opencv-python>=4.8.0        # 视频处理与图像显示
+
+# GUI 界面
+PyQt5>=5.15.0               # 图形用户界面
+
+# 数据处理
+numpy>=1.24.0               # 数值计算
+Pillow>=10.0.0              # 图像处理
+
+# 语音反馈（Windows）
+comtypes>=1.4.1             # Windows SAPI 语音接口
